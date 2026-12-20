@@ -136,6 +136,7 @@ def build_prompt(skill: str) -> None:
 {skill}
 """
     write_text(target / "heige-image-cards.md", prompt)
+    shutil.copy2(ROOT / "LICENSE", target / "LICENSE")
 
 
 def main() -> None:

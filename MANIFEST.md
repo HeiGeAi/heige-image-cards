@@ -7,7 +7,7 @@
 - `SECURITY.md`：安全边界和安装前检查。
 - `INSTALL.md`：跨平台安装说明。
 - `CHANGELOG.md`：版本记录。
-- `LICENSE`：MIT 许可证。
+- `LICENSE`：MITNC-1.0 许可证。
 
 ## 构建与校验
 
